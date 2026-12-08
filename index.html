@@ -24,8 +24,12 @@
 </main>
 <script>
   // Fixed entry point: sends visitors to the app's current address (stored in url.txt).
-  // Only the public pages are forwarded: sign in and create account.
-  var page = location.hash === '#/register' ? '#/register' : '#/login';
+  // Forwarded pages: sign in, create account, and personal access links (#/acceso?t=...).
+  // The access token lives only in the link itself (the part after #), never in this site.
+  var h = location.hash;
+  var page = h === '#/register' ? '#/register'
+    : /^#\/acceso\?t=[A-Za-z0-9_-]{20,100}$/.test(h) ? h
+    : '#/login';
   fetch('url.txt?' + Date.now(), { cache: 'no-store' })
     .then(function (r) { return r.text(); })
     .then(function (u) {
