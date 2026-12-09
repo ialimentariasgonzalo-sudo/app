@@ -1,1 +1,1 @@
-https://duty-fire-dev-committees.trycloudflare.com
+https://api.trycloudflare.com
