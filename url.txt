@@ -1,1 +1,1 @@
-https://stable-wear-thrown-medieval.trycloudflare.com
+https://api.trycloudflare.com
