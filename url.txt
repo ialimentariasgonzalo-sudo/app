@@ -1,1 +1,1 @@
-https://functionality-pillow-bracelet-ends.trycloudflare.com
+https://api.trycloudflare.com
