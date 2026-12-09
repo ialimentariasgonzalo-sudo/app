@@ -1,1 +1,1 @@
-https://granted-law-trail-native.trycloudflare.com
+https://api.trycloudflare.com
