@@ -1,1 +1,1 @@
-https://livecam-entering-newbie-tyler.trycloudflare.com
+https://api.trycloudflare.com
