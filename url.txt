@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://airlines-mortality-jon-summit.trycloudflare.com
