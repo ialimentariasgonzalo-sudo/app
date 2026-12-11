@@ -1,1 +1,1 @@
-https://ethics-somewhere-franklin-seems.trycloudflare.com
+https://api.trycloudflare.com
