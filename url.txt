@@ -1,1 +1,1 @@
-https://trip-indoor-sheets-saving.trycloudflare.com
+https://api.trycloudflare.com
