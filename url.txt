@@ -1,1 +1,1 @@
-https://philips-operates-unless-viii.trycloudflare.com
+https://api.trycloudflare.com
