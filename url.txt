@@ -1,1 +1,1 @@
-https://hometown-cruise-votes-revision.trycloudflare.com
+https://api.trycloudflare.com
