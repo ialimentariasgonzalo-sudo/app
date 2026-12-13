@@ -1,1 +1,1 @@
-https://dev-souls-consistently-transparent.trycloudflare.com
+https://api.trycloudflare.com
