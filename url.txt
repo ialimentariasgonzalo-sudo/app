@@ -1,1 +1,1 @@
-https://nicholas-jennifer-allied-franchise.trycloudflare.com
+https://api.trycloudflare.com
