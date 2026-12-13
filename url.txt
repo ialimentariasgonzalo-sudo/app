@@ -1,1 +1,1 @@
-https://supports-wings-delayed-ecology.trycloudflare.com
+https://api.trycloudflare.com
