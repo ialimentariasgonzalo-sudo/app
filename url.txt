@@ -1,1 +1,1 @@
-https://mixing-prototype-digital-commonly.trycloudflare.com
+https://api.trycloudflare.com
