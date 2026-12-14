@@ -1,1 +1,1 @@
-https://city-adaptive-clear-podcast.trycloudflare.com
+https://api.trycloudflare.com
