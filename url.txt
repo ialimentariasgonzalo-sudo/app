@@ -1,1 +1,1 @@
-https://recycling-powerful-prisoner-managed.trycloudflare.com
+https://api.trycloudflare.com
