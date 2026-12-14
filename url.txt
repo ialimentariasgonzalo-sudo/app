@@ -1,1 +1,1 @@
-https://todd-tours-physiology-journalists.trycloudflare.com
+https://api.trycloudflare.com
