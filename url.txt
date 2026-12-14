@@ -1,1 +1,1 @@
-https://could-cuts-sequences-announcement.trycloudflare.com
+https://api.trycloudflare.com
