@@ -1,1 +1,1 @@
-https://cold-hart-skins-biodiversity.trycloudflare.com
+https://api.trycloudflare.com
