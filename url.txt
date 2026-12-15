@@ -1,1 +1,1 @@
-https://poker-prague-buck-let.trycloudflare.com
+https://api.trycloudflare.com
