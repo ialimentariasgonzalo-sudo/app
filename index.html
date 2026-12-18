@@ -34,7 +34,7 @@
     .then(function (r) { return r.text(); })
     .then(function (u) {
       u = u.trim();
-      if (!/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(u)) throw new Error('bad url');
+      if (!/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(u) || /^https:\/\/api\./.test(u)) throw new Error('bad url');
       location.replace(u + '/' + page);
     })
     .catch(function () {
